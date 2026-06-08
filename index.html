@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Konita Tersayang ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1>💖 Preparing Something Special For Konita 💖</h1>
+
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Music -->
+    <audio id="bgMusic" loop>
+        <source src="assets/music/our-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Sakura Container -->
+    <div id="sakura-container"></div>
+
+    <!-- Hearts Container -->
+    <div id="heart-container"></div>
+
+    <!-- PAGE 1 -->
+    <div class="page active" id="page1">
+
+        <h1 class="title">
+            Konita Tersayang ❤️
+        </h1>
+
+        <p class="subtitle">
+            Ada hadiah kecil yang sudah menunggumu...
+        </p>
+
+        <button class="nav-btn" onclick="startGift()">
+            ✨ Open My Gift ✨
+        </button>
+
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="page" id="page2">
+
+        <h1>📸 Our Beautiful Memories</h1>
+
+        <div class="slideshow">
+
+            <img
+                id="slide"
+                src="assets/photos/photo1.jpg"
+                alt="Memory"
+            >
+
+        </div>
+
+        <div class="button-group">
+
+            <button class="nav-btn" onclick="prevPage()">
+                ⬅ Back
+            </button>
+
+            <button class="nav-btn" onclick="nextPage()">
+                Next ❤️
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 3 -->
+    <div class="page" id="page3">
+
+        <h1>💌 Secret Letter</h1>
+
+        <div class="letter">
+
+            <p>
+                Selamat ulang tahun, Konita Tersayang ❤️
+            </p>
+
+            <p>
+                Terima kasih sudah menjadi seseorang yang
+                membuat hari-hariku terasa lebih indah.
+            </p>
+
+            <p>
+                Semoga semua hal baik selalu datang
+                menghampirimu, dan semoga senyummu
+                selalu menjadi bagian dari setiap harimu.
+            </p>
+
+            <p>
+                Hari ini adalah harimu.
+                Nikmati setiap momennya,
+                karena kamu pantas mendapatkan
+                kebahagiaan yang luar biasa.
+            </p>
+
+        </div>
+
+        <div class="button-group">
+
+            <button class="nav-btn" onclick="prevPage()">
+                ⬅ Back
+            </button>
+
+            <button class="nav-btn" onclick="nextPage()">
+                Next ❤️
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 4 -->
+    <div class="page" id="page4">
+
+        <h1>❤️ Reasons I Love You ❤️</h1>
+
+        <div id="reason-box"></div>
+
+        <div class="button-group">
+
+            <button class="nav-btn" onclick="prevPage()">
+                ⬅ Back
+            </button>
+
+            <button class="nav-btn" onclick="nextPage()">
+                Next ❤️
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 5 -->
+    <div class="page" id="page5">
+
+        <h1>🎂 Birthday Wishes 🎂</h1>
+
+        <div class="wish-box">
+
+            <p>
+                Semoga semua impianmu perlahan
+                menjadi kenyataan.
+            </p>
+
+            <p>
+                Semoga kesehatan,
+                kebahagiaan,
+                dan keberuntungan
+                selalu menyertaimu.
+            </p>
+
+            <p>
+                Dan semoga tahun ini
+                menjadi salah satu tahun
+                terbaik dalam hidupmu.
+            </p>
+
+        </div>
+
+        <div class="button-group">
+
+            <button class="nav-btn" onclick="prevPage()">
+                ⬅ Back
+            </button>
+
+            <button class="nav-btn" onclick="nextPage()">
+                Final Surprise 🎁
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 6 -->
+    <div class="page" id="page6">
+
+        <h1 class="final-title">
+            🎉 Happy Birthday 🎉
+        </h1>
+
+        <h2>
+            Konita Tersayang ❤️
+        </h2>
+
+        <p class="final-text">
+            Thank you for being part of my life.
+            You make ordinary days feel special.
+            I hope today is filled with happiness,
+            laughter, and beautiful memories.
+        </p>
+
+        <div class="button-group">
+
+            <button id="celebrateBtn" class="nav-btn" onclick="confetti()">
+                🎉 Celebrate 🎉
+            </button>
+
+            <button class="nav-btn" onclick="restartPages()">
+                ❤️ Replay
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
